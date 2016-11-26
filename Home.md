@@ -12,6 +12,9 @@ The player controls a pug, square, or object on a bordered plane. As it moves fo
 
 ## ART Concept
 
+![](https://raw.githubusercontent.com/xsery/pug_catch.github.io/master/Layout-3---Banner.png)
+
 ## Sound
 
+Sound effects: Freesound
 
