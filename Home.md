@@ -17,4 +17,6 @@ The player controls a pug, square, or object on a bordered plane. As it moves fo
 ## Sound
 
 Sound effects: Freesound
+Main theme: Dogsong - Undertale mixed by the team
+
 
