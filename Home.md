@@ -3,7 +3,7 @@ Welcome to the Pugcatch wiki!
 Pugcatch is based on the common videogame concept where the player walks on platform a line which grows in length, with the line itself being a primary obstacle. The concept originated in the 1976 arcade game Blockade, and the ease of implementing Snake has led to hundreds of versions (some of which have the word snake or worm in the title) for many platforms. There are over 300 for iOS alone.
 
 Pugcatch creators:
-* Francisca Augusto - Developer
+* Francisca Augusto - Game Designer
 * Hanna Pinheiro - Designer
 * Irlan Costa - Developer
 
